@@ -1,0 +1,13 @@
+store_id,store_name,county,region,opened_year,size_sqm
+S01,Savannah Nairobi CBD  ,Nairobi,Nairobi,2016,1800
+S02,Savannah Westlands  ,Nairobi,Nairobi,2018,2200
+S03,Savannah Kasarani,Nairobi,Nairobi,2019,1500
+S04,Savannah Embakasi,Nairobi,Nairobi,2020,1700
+S05,Savannah Nyali,Mombasa,Coast,2017,1600
+S06,Savannah Kisumu Central,Kisumu,Western,2018,1400
+S07,Savannah Nakuru Town,Nakuru,Rift Valley,2019,1500
+S08,Savannah Eldoret  ,Uasin Gishu,Rift Valley,2021,1300
+S09,Savannah Thika Road,Kiambu,Central,2020,1600
+S10,Savannah Nyeri,Nyeri,Central,2022,1100
+S11,Savannah Kerugoya  ,Kirinyaga,Central,2023,900
+S12,Savannah Machakos,Machakos,Eastern,2022,1000

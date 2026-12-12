@@ -1,0 +1,29 @@
+step_no,table,step,issue,rows_affected,action,justification
+1,stores,standardise text,trailing whitespace in store_name,4,str.strip(),Whitespace makes identical names look different in GROUP BY / joins.
+2,products,deduplicate,duplicate product_id rows,3,dropped repeats (kept first),product_id is the primary key; repeats are exact copies.
+3,products,standardise text,inconsistent category casing,7,strip + title-case,'groceries' and 'Groceries' must be one category.
+4,products,validity,unit_cost greater than list_price,2,"set to missing, then imputed below",Selling every unit below cost is implausible for a catalogue item; treated as an entry error.
+5,products,completeness,missing/invalid unit_cost,5,imputed = list_price x category median cost ratio; flagged in cost_imputed,Keeps products in profit analysis; flag lets analysts exclude imputed costs (sensitivity check).
+6,customers,deduplicate,duplicate customer_id rows,120,dropped repeats (kept first),customer_id is the primary key.
+7,customers,standardise text,county in upper case / missing,234,title-case; missing -> 'Unknown',Consistent labels for segmentation; unknown kept rather than dropped.
+8,customers,consistency,mixed signup_date formats (ISO and DD/MM/YYYY),6000,parsed with explicit formats,Kenyan convention is day-first; explicit formats avoid mis-parsing 03/04 as March.
+9,customers,validity,implausible date_of_birth (before 1930 or after 2007),30,age_band = 'Unknown',Loyalty members must be adults; impossible ages cannot be corrected.
+10,customers,completeness,missing loyalty_tier,120,set to 'Unknown',"Tier cannot be inferred reliably; keep the customer, label honestly."
+11,customers,privacy,"direct identifiers: full_name, phone, email, exact date_of_birth, raw customer_id",6000,dropped; customer_id replaced by keyed hash 'customer_key'; DOB generalised to age_band,"Data minimisation: analysis needs segments, not identities (see data/README.md)."
+12,sales,uniqueness,duplicate order lines (same line_id),986,dropped repeats (kept first),Duplicates double-count revenue.
+13,sales,consistency,unparseable order_date,0,dropped,Cannot place the sale in time.
+14,sales,timeliness,order_date after the extract date (future-dated),194,dropped,A sale cannot happen after the extract was taken.
+15,sales,timeliness,order_date outside the 2025 reporting window,264,dropped from analysis,Analysis scope is calendar 2025; too few rows outside the window to analyse separately.
+16,sales,consistency,store_id in lower case / with trailing space,3271,strip + upper,Must match stores.store_id for joins.
+17,sales,validity,store_id not found in stores,0,dropped,Cannot attribute sale to a store.
+18,sales,consistency,"payment_method spelling variants (Mpesa, MPESA, m-pesa, Visa...)",3921,mapped to M-Pesa / Cash / Card,One label per payment type.
+19,sales,completeness,missing payment_method,1221,set to 'Unknown',Payment method does not affect revenue; keep the row.
+20,sales,validity,quantity <= 0 or > 50,455,dropped,Zero/negative = returns or entry errors (no return flag in extract); 999 is an obvious keying error.
+21,sales,validity,product_id not found in products,0,dropped,Cannot price or categorise the line.
+22,sales,completeness,missing unit_price,651,filled with product list_price,"The product catalogue holds one 2025 price per product, so list_price is the best reference."
+23,sales,accuracy,unit_price more than 3x away from list_price (decimal-point errors),255,replaced with list_price,"A 10x price on a bag of flour is a keying error, not a real sale."
+24,sales,validity,discount_pct negative or above the 30% policy cap,197,dropped,Cannot know the true discount; imputing would bias the discount KPIs central to this analysis.
+25,sales,validity,customer_id not found in customers (orphan keys),124,"customer_key = NULL, customer_status = 'unverified' (excluded from member vs walk-in comparisons)","Row is a valid sale, but membership cannot be verified."
+26,sales,privacy,raw customer_id in sales,64647,replaced by keyed hash customer_key,Same pseudonym as the customers table so joins still work.
+27,sales,derived,calculated measures,64647,"gross_revenue, discount_amount, net_revenue, cogs, gross_profit, order_month, quarter, is_weekend",net_revenue = qty x unit_price x (1 - discount); gross_profit = net_revenue - qty x unit_cost.
+28,sales,summary,raw vs clean row count,2096,"66,743 raw rows -> 64,647 clean rows (96.9% retained)",Overall retention after all rules.

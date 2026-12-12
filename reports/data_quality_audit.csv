@@ -1,0 +1,25 @@
+dimension,table,check,failing_rows,total_rows,pct_failing
+Completeness,sales,missing unit_price,664,66743,0.99
+Completeness,sales,missing payment_method,1253,66743,1.88
+Completeness,customers,missing phone,183,6120,2.99
+Completeness,customers,missing email,912,6120,14.9
+Completeness,customers,missing county,122,6120,1.99
+Completeness,customers,missing loyalty_tier,121,6120,1.98
+Completeness,products,missing unit_cost,3,99,3.03
+Uniqueness,sales,duplicate line_id,986,66743,1.48
+Uniqueness,customers,duplicate customer_id,120,6120,1.96
+Uniqueness,products,duplicate product_id,3,99,3.03
+Validity,sales,quantity <= 0,402,66743,0.6
+Validity,sales,quantity > 50,66,66743,0.1
+Validity,sales,discount_pct < 0 or > 30,199,66743,0.3
+Validity,customers,implausible date_of_birth (<1930 or >2007),32,6120,0.52
+Validity,products,unit_cost > list_price,2,99,2.02
+Validity,sales,customer_id not in customers (orphan),132,66743,0.2
+Consistency,sales,order_date not in ISO format,9594,66743,14.37
+Consistency,sales,store_id not upper-case/trimmed,3333,66743,4.99
+Consistency,sales,payment_method spelling variants,4008,66743,6.01
+Consistency,products,category casing variants,7,99,7.07
+Consistency,customers,phone not in 07XXXXXXXX format,2370,6120,38.73
+Accuracy,sales,unit_price >3x or <1/3 of list_price,263,66743,0.39
+Timeliness,sales,order_date after extract date,198,66743,0.3
+Timeliness,sales,order_date before 2025 reporting window,267,66743,0.4

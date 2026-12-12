@@ -1,0 +1,177 @@
+{
+  "fy": {
+    "Net revenue (KES)": 23218854.1,
+    "Gross profit (KES)": 4535385.79,
+    "Gross margin %": 19.53320250201322,
+    "Discount rate %": 3.833795308704817,
+    "Orders": 14991.0,
+    "Average order value (KES)": 1548.8529184177173,
+    "Lines per order": 4.3123874324594755,
+    "Loss-making lines %": 1.3937228332327873,
+    "Member share of net revenue %": 53.3828043219411
+  },
+  "h1": {
+    "Net revenue (KES)": 10717516.649999999,
+    "Gross profit (KES)": 2154715.17,
+    "Gross margin %": 20.104612293744374,
+    "Discount rate %": 3.0829244450392643,
+    "Orders": 7104.0,
+    "Average order value (KES)": 1508.6594383445945,
+    "Lines per order": 4.142454954954955,
+    "Loss-making lines %": 0.8325404376784016,
+    "Member share of net revenue %": 52.614008768533154
+  },
+  "h2": {
+    "Net revenue (KES)": 12501337.45,
+    "Gross profit (KES)": 2380670.62,
+    "Gross margin %": 19.043327400141496,
+    "Discount rate %": 4.4683222190933645,
+    "Orders": 8433.0,
+    "Average order value (KES)": 1482.4306237400688,
+    "Lines per order": 4.176331080279853,
+    "Loss-making lines %": 1.8626309662398137,
+    "Member share of net revenue %": 54.041900132853385
+  },
+  "gm_drop_pp": -1.0612848936028776,
+  "discount_effect_pp": -1.1570693366556029,
+  "other_effect_pp": 0.09578444305272527,
+  "discount_share_explained": 1.0902532803680582,
+  "disc_within_pp": 1.3329619852136214,
+  "disc_mix_pp": 0.052435788840478025,
+  "worst_stores": [
+    {
+      "store_name": "Savannah Kerugoya",
+      "discount_rate_pct": 4.84,
+      "gross_margin_pct": 18.68
+    },
+    {
+      "store_name": "Savannah Thika Road",
+      "discount_rate_pct": 4.73,
+      "gross_margin_pct": 18.71
+    }
+  ],
+  "median_store_discount": 3.675,
+  "median_store_margin": 19.665,
+  "members": {
+    "aov": 1855.2425460260438,
+    "gp_order": 334.71524173027996,
+    "orders": 6681,
+    "discount_rate": 5.57,
+    "margin": 18.04
+  },
+  "walkins": {
+    "aov": 1298.1695751594657,
+    "gp_order": 275.7490552413046,
+    "orders": 8309,
+    "discount_rate": 1.76,
+    "margin": 21.24
+  },
+  "ttest_aov": {
+    "t": 28.849370607104678,
+    "p": 2.0097437343817424e-177,
+    "diff": 557.0729708665781,
+    "ci_low": 519.2230932576938,
+    "ci_high": 594.9228484754624,
+    "cohens_d": 0.48367866186886166,
+    "n_a": 6681,
+    "n_b": 8309
+  },
+  "ttest_gp": {
+    "t": 16.92485279169042,
+    "p": 1.282602323078647e-63,
+    "diff": 58.96618648897538,
+    "ci_low": 52.1370759954972,
+    "ci_high": 65.79529698245356,
+    "cohens_d": 0.28013791432761453,
+    "n_a": 6681,
+    "n_b": 8309
+  },
+  "mannwhitney_p": 1.7764444512504115e-221,
+  "chi2": {
+    "chi2": 123.03408183456659,
+    "p": 1.3707399349752007e-28,
+    "odds_ratio": 2.260769361125233,
+    "loss_h1_pct": 0.8325404376784015,
+    "loss_h2_pct": 1.8626309662398137
+  },
+  "gold": {
+    "discount_h1": 8.97,
+    "discount_h2": 10.39,
+    "margin_h2": 13.77
+  },
+  "top20_member_revenue_share": 47.3,
+  "scenario": {
+    "cap": 15,
+    "outlier_stores": [
+      "S09",
+      "S11"
+    ],
+    "affected_pct": 4.47816604018748,
+    "uplift": {
+      "0.00": 95809.14338509596,
+      "0.10": 83922.59904658629,
+      "0.25": 66092.78253882224
+    },
+    "g12": {
+      "0.00": 61798.75999999978,
+      "0.10": 53313.253999999724,
+      "0.25": 40584.99500000011
+    },
+    "g3": {
+      "0.00": 34010.38338509618,
+      "0.10": 30609.345046586564,
+      "0.25": 25507.787538822136
+    },
+    "uplift_pct_gp_10": 1.8503960397729757
+  },
+  "loss_lines": {
+    "lines_loss_pct": 1.3937228332327873,
+    "loss_amount": -29035.07
+  },
+  "category_margin": [
+    {
+      "category": "Fresh Produce",
+      "h1_margin_pct": 20.24,
+      "h2_margin_pct": 19.0
+    },
+    {
+      "category": "Dairy & Eggs",
+      "h1_margin_pct": 14.75,
+      "h2_margin_pct": 13.52
+    },
+    {
+      "category": "Electronics & Mobile",
+      "h1_margin_pct": 8.87,
+      "h2_margin_pct": 7.67
+    },
+    {
+      "category": "Beverages",
+      "h1_margin_pct": 21.2,
+      "h2_margin_pct": 20.02
+    },
+    {
+      "category": "Personal Care",
+      "h1_margin_pct": 30.11,
+      "h2_margin_pct": 28.93
+    },
+    {
+      "category": "Bakery",
+      "h1_margin_pct": 35.07,
+      "h2_margin_pct": 33.97
+    },
+    {
+      "category": "Groceries",
+      "h1_margin_pct": 13.18,
+      "h2_margin_pct": 12.08
+    },
+    {
+      "category": "Household",
+      "h1_margin_pct": 25.28,
+      "h2_margin_pct": 24.27
+    }
+  ],
+  "retention": 0.9685959576285154,
+  "clean_rows": 64647,
+  "raw_rows": 66743,
+  "suppressed_groups": 5
+}

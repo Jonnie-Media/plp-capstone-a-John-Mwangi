@@ -1,0 +1,100 @@
+product_id,product_name,category,unit_cost,list_price
+P001,Maize Flour 2kg,Groceries,456.71,535.0
+P002,Wheat Flour 2kg,Groceries,544.8,650.0
+P003,Rice Pishori 2kg,Groceries,90.36,110.0
+P004,Sugar 2kg,Groceries,433.07,520.0
+P005,Cooking Oil 1L,Groceries,168.0,120.0
+P006,Cooking Oil 3L,Groceries,173.12,210.0
+P007,Spaghetti 500g,groceries,328.1,395.0
+P008,Beans 1kg,Groceries,216.59,250.0
+P009,Tea Leaves 250g,groceries,284.76,325.0
+P010,Salt 1kg,Groceries,509.47,605.0
+P011,Tomato Paste 200g,Groceries,442.25,515.0
+P012,Cornflakes 500g,Groceries,694.19,840.0
+P013,Tomatoes 1kg,Fresh Produce,145.15,180.0
+P014,Onions 1kg,Fresh Produce,73.52,90.0
+P015,Kale Sukuma Wiki Bunch,Fresh Produce,34.75,45.0
+P016,Potatoes 2kg,Fresh Produce,124.13,165.0
+P017,Bananas 1kg,Fresh Produce,51.61,65.0
+P018,Avocado Each,Fresh Produce,72.61,90.0
+P019,Carrots 1kg,Fresh Produce,31.47,40.0
+P020,Cabbage Each,Fresh Produce,38.66,50.0
+P021,Oranges 1kg,Fresh Produce,60.94,80.0
+P022,Mangoes 1kg,fresh produce,119.72,150.0
+P023,Spinach Bunch,Fresh Produce,156.55,205.0
+P024,Watermelon Each,Fresh Produce,59.99,75.0
+P025,Fresh Milk 500ml,Dairy & Eggs,257.12,305.0
+P026,Fresh Milk 1L,Dairy & Eggs,80.72,95.0
+P027,Yoghurt 500ml,Dairy & Eggs,318.54,390.0
+P028,Mala 500ml,dairy & eggs,259.51,320.0
+P029,Butter 250g,Dairy & Eggs,147.88,180.0
+P030,Eggs Tray of 30,Dairy & Eggs,71.76,85.0
+P031,Cheddar Cheese 250g,Dairy & Eggs,243.8,295.0
+P032,Margarine 500g,dairy & eggs,186.7,230.0
+P033,UHT Milk 1L,Dairy & Eggs,378.0,270.0
+P034,Cream 250ml,Dairy & Eggs,187.83,225.0
+P035,Eggs Half Tray,Dairy & Eggs,53.83,65.0
+P036,Ghee 500g,Dairy & Eggs,82.96,100.0
+P037,Soda 2L,Beverages,244.63,315.0
+P038,Soda 500ml,Beverages,34.73,45.0
+P039,Bottled Water 1.5L,beverages,58.7,80.0
+P040,Juice 1L,Beverages,111.85,155.0
+P041,Energy Drink 330ml,Beverages,151.87,200.0
+P042,Instant Coffee 100g,Beverages,223.24,285.0
+P043,Ready Tea 500ml,Beverages,31.64,40.0
+P044,Malt Drink 330ml,Beverages,173.38,230.0
+P045,Cordial 750ml,Beverages,44.99,60.0
+P046,Soda 300ml,beverages,43.82,60.0
+P047,Sparkling Water 500ml,Beverages,91.43,120.0
+P048,Drinking Chocolate 200g,Beverages,62.64,85.0
+P049,Laundry Soap Bar,Household,150.73,195.0
+P050,Washing Powder 1kg,Household,70.3,100.0
+P051,Dish Soap 750ml,Household,669.72,925.0
+P052,Toilet Paper 10 Pack,Household,105.37,150.0
+P053,Bleach 1L,Household,462.5,640.0
+P054,Floor Cleaner 1L,Household,189.56,250.0
+P055,Matchbox Pack,Household,63.7,90.0
+P056,Charcoal Bag,Household,,255.0
+P057,Sponge Pack,Household,121.05,165.0
+P058,Garbage Bags Roll,Household,81.82,115.0
+P059,Insecticide Spray,Household,437.08,605.0
+P060,Light Bulb LED,Household,175.16,240.0
+P061,Bathing Soap,Personal Care,199.78,305.0
+P062,Toothpaste 100ml,Personal Care,64.45,95.0
+P063,Body Lotion 400ml,Personal Care,60.35,90.0
+P064,Deodorant Roll-on,Personal Care,119.94,170.0
+P065,Shampoo 400ml,Personal Care,66.12,100.0
+P066,Sanitary Pads 8 Pack,Personal Care,75.3,120.0
+P067,Razor Pack,Personal Care,209.02,305.0
+P068,Petroleum Jelly 250ml,Personal Care,222.49,310.0
+P069,Hand Wash 500ml,Personal Care,,725.0
+P070,Toothbrush,Personal Care,345.19,485.0
+P071,Hair Oil 250ml,Personal Care,164.38,245.0
+P072,Baby Diapers 30 Pack,Personal Care,460.66,695.0
+P073,White Bread 400g,Bakery,74.06,110.0
+P074,Brown Bread 400g,Bakery,51.83,80.0
+P075,Mandazi Pack,Bakery,73.27,105.0
+P076,Chapati Pack of 5,Bakery,146.49,240.0
+P077,Scones Pack,Bakery,35.45,55.0
+P078,Cake Slice,Bakery,31.64,50.0
+P079,Doughnuts Pack,Bakery,47.55,75.0
+P080,Samosa Pack of 4,Bakery,121.51,195.0
+P081,Buns Pack of 6,Bakery,30.42,50.0
+P082,Birthday Cake Small,Bakery,45.26,65.0
+P083,Cookies Pack,Bakery,89.49,135.0
+P084,Croissant Each,Bakery,148.6,240.0
+P085,Phone Charger USB,Electronics & Mobile,349.44,405.0
+P086,Earphones Wired,Electronics & Mobile,333.41,375.0
+P087,Power Bank 10000mAh,Electronics & Mobile,289.39,335.0
+P088,Torch Rechargeable,Electronics & Mobile,,250.0
+P089,Extension Cable 4-way,Electronics & Mobile,507.67,590.0
+P090,AA Batteries 4 Pack,Electronics & Mobile,2178.96,2490.0
+P091,USB Flash Drive 32GB,Electronics & Mobile,2148.66,2480.0
+P092,Phone Case Universal,Electronics & Mobile,693.8,770.0
+P093,Bluetooth Speaker Mini,Electronics & Mobile,1500.91,1705.0
+P094,Solar Lamp,Electronics & Mobile,443.45,485.0
+P095,Airtime Voucher 100,Electronics & Mobile,1424.2,1575.0
+P096,Memory Card 64GB,Electronics & Mobile,2598.9,2870.0
+P081,Buns Pack of 6,Bakery,30.42,50.0
+P078,Cake Slice,Bakery,31.64,50.0
+P074,Brown Bread 400g,Bakery,51.83,80.0
